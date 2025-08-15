@@ -1,0 +1,2 @@
+/Users/amar/Downloads/Bumou.ZIP/Frontend/android/app/.cxx/Debug/b711p306/arm64-v8a/CMakeFiles/edit_cache.dir
+/Users/amar/Downloads/Bumou.ZIP/Frontend/android/app/.cxx/Debug/b711p306/arm64-v8a/CMakeFiles/rebuild_cache.dir

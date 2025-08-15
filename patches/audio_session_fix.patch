@@ -1,0 +1,20 @@
+--- lib/src/main/java/com/ryanheise/audio_session/AndroidAudioManager.java
++++ lib/src/main/java/com/ryanheise/audio_session/AndroidAudioManager.java
+@@ -598,7 +598,7 @@
+     void registerNoisyReceiver() {
+         if (!registered) {
+             registered = true;
+-            ContextCompat.registerReceiver(applicationContext, noisyReceiver, new IntentFilter(AudioManager.ACTION_AUDIO_BECOMING_NOISY), ContextCompat.RECEIVER_EXPORTED);
++            applicationContext.registerReceiver(noisyReceiver, new IntentFilter(AudioManager.ACTION_AUDIO_BECOMING_NOISY));
+         }
+     }
+ 
+@@ -620,7 +620,7 @@
+     void registerScoReceiver() {
+         if (!registered) {
+             registered = true;
+-            ContextCompat.registerReceiver(applicationContext, scoReceiver, new IntentFilter(AudioManager.ACTION_SCO_AUDIO_STATE_UPDATED), ContextCompat.RECEIVER_EXPORTED);
++            applicationContext.registerReceiver(scoReceiver, new IntentFilter(AudioManager.ACTION_SCO_AUDIO_STATE_UPDATED));
+         }
+     }
+ 

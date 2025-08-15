@@ -1,0 +1,2 @@
+/Users/macbook/Desktop/Bumou/Frontend/android/app/.cxx/RelWithDebInfo/4c614d4g/x86_64/CMakeFiles/edit_cache.dir
+/Users/macbook/Desktop/Bumou/Frontend/android/app/.cxx/RelWithDebInfo/4c614d4g/x86_64/CMakeFiles/rebuild_cache.dir
